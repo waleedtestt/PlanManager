@@ -4,8 +4,17 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Web Marketing Pro | Marketing Plan</title>
+
+    <!-- Tailwind -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind Config -->
     <script>
       tailwind.config = {
         theme: {
@@ -14,52 +23,65 @@
               sans: ['Tajawal', 'sans-serif'],
             },
             colors: {
-              primary: '#2563EB', // Blue from logo concept
+              primary: '#2563EB',
               secondary: '#1E40AF',
               accent: '#3B82F6',
               dark: '#0F172A',
-            }
-          }
-        }
-      }
+            },
+          },
+        },
+      };
     </script>
+
+    <!-- Custom Styles -->
     <style>
       body {
         font-family: 'Tajawal', sans-serif;
         background-color: #F8FAFC;
       }
+
       /* Custom Scrollbar */
       ::-webkit-scrollbar {
         width: 8px;
       }
       ::-webkit-scrollbar-track {
-        background: #f1f1f1; 
+        background: #f1f1f1;
       }
       ::-webkit-scrollbar-thumb {
-        background: #cbd5e1; 
+        background: #cbd5e1;
         border-radius: 4px;
       }
       ::-webkit-scrollbar-thumb:hover {
-        background: #94a3b8; 
+        background: #94a3b8;
       }
     </style>
 
-<link rel="stylesheet" href="/index.css">
-  <script type="importmap">
-{
-  "imports": {
-    "react-dom/client": "https://esm.sh/react-dom@^19.2.3/client",
-    "react-dom": "https://esm.sh/react-dom@^19.2.3",
-    "react": "https://esm.sh/react@^19.2.3",
-    "recharts": "https://esm.sh/recharts@^3.6.0",
-    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
-    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
-    "react/": "https://esm.sh/react@^19.2.3/"
-  }
-}
-</script>
-  <script type="module" crossorigin src="/assets/index-BV6AEhNv.js"></script>
-</head>
+    <!-- Local CSS (relative path) -->
+    <link rel="stylesheet" href="./index.css" />
+
+    <!-- Import Map -->
+    <script type="importmap">
+      {
+        "imports": {
+          "react-dom/client": "https://esm.sh/react-dom@^19.2.3/client",
+          "react-dom": "https://esm.sh/react-dom@^19.2.3",
+          "react": "https://esm.sh/react@^19.2.3",
+          "recharts": "https://esm.sh/recharts@^3.6.0",
+          "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+          "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+          "react/": "https://esm.sh/react@^19.2.3/"
+        }
+      }
+    </script>
+
+    <!-- Main JS bundle (relative path) -->
+    <script
+      type="module"
+      crossorigin
+      src="./assets/index-BV6AEhNv.js"
+    ></script>
+  </head>
+
   <body>
     <div id="root"></div>
   </body>
